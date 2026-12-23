@@ -1,6 +1,6 @@
 # SupermercadoPOS para Windows
 
-**[Descargar el instalador](https://github.com/santiagoardila99/supermercado-pos-instalador/raw/main/SupermercadoPOS-Instalador-2.0.5.exe)**
+**[Descargar el instalador](https://github.com/santiagoardila99/supermercado-pos-instalador/raw/main/SupermercadoPOS-Instalador-2.0.6.exe)**
 
 1. Abre el archivo descargado. Se instala solo y deja el ícono en el escritorio.
 2. Entra con tu cuenta. La primera vez el computador necesita internet.
