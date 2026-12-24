@@ -1,8 +1,8 @@
-version: 2.0.12
+version: 2.0.13
 files:
-  - url: SupermercadoPOS-Instalador-2.0.12.exe
-    sha512: /j+o1Q3T5NrJH5tNIBxKbEq2OMgdTPAaEzAo+smoxJg9ofyQqm4mxxa954IebrlKL8lGd71k12IOG79ZPRjDGw==
-    size: 79371507
-path: SupermercadoPOS-Instalador-2.0.12.exe
-sha512: /j+o1Q3T5NrJH5tNIBxKbEq2OMgdTPAaEzAo+smoxJg9ofyQqm4mxxa954IebrlKL8lGd71k12IOG79ZPRjDGw==
-releaseDate: '2026-12-24T16:53:28.140Z'
+  - url: SupermercadoPOS-Instalador-2.0.13.exe
+    sha512: +M1bAJyXciECxPyCdI1EZv8kFLsVWY7WbUMdof8i3yhKlMrc1g9AEgclLeL8+X82hwrvActRQfxQPkM0VdvFcg==
+    size: 79378189
+path: SupermercadoPOS-Instalador-2.0.13.exe
+sha512: +M1bAJyXciECxPyCdI1EZv8kFLsVWY7WbUMdof8i3yhKlMrc1g9AEgclLeL8+X82hwrvActRQfxQPkM0VdvFcg==
+releaseDate: '2026-12-24T17:21:35.418Z'
