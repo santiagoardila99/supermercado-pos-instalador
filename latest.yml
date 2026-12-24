@@ -1,8 +1,8 @@
-version: 2.0.8
+version: 2.0.9
 files:
-  - url: SupermercadoPOS-Instalador-2.0.8.exe
-    sha512: k6EQbLSwnolbGeJHsVtuzb/dMYgw6q/SocSK6xA1/ToMNf0lfoNpNraqT5p73AN8HRZ7816yL00By9hvXNmaGA==
-    size: 79366080
-path: SupermercadoPOS-Instalador-2.0.8.exe
-sha512: k6EQbLSwnolbGeJHsVtuzb/dMYgw6q/SocSK6xA1/ToMNf0lfoNpNraqT5p73AN8HRZ7816yL00By9hvXNmaGA==
-releaseDate: '2026-12-24T00:51:53.724Z'
+  - url: SupermercadoPOS-Instalador-2.0.9.exe
+    sha512: MFZl0F/AEZ7aeoQYdA9E1wRV71uJ56qXxjMqSO5sUlhw7XbkfR1XUidEMF/M6dHLpd2s/NqLS8yzEpe4BqfJxA==
+    size: 79367176
+path: SupermercadoPOS-Instalador-2.0.9.exe
+sha512: MFZl0F/AEZ7aeoQYdA9E1wRV71uJ56qXxjMqSO5sUlhw7XbkfR1XUidEMF/M6dHLpd2s/NqLS8yzEpe4BqfJxA==
+releaseDate: '2026-12-24T02:23:50.601Z'
